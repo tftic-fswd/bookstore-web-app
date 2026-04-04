@@ -9,9 +9,10 @@ import { CreateAuthorDTO } from '../../dtos/create-author.dto';
 import { AuthorsService } from '../../services/authors.service';
 
 @Component({
-  selector: 'app-author-form',
-  templateUrl: './author-form.component.html',
-  providers: [AuthorsService, FormBuilder],
+    selector: 'app-author-form',
+    templateUrl: './author-form.component.html',
+    providers: [AuthorsService, FormBuilder],
+    standalone: false
 })
 export class AuthorFormComponent implements OnInit {
   authorForm: FormGroup;

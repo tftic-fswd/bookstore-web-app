@@ -22,14 +22,15 @@ export const passwordMatchValidator: ValidatorFn = (
 };
 
 @Directive({
-  selector: '[appPasswordConfirm]',
-  providers: [
-    {
-      provide: NG_VALIDATORS,
-      useExisting: IdentityRevealedValidatorDirective,
-      multi: true,
-    },
-  ],
+    selector: '[appPasswordConfirm]',
+    providers: [
+        {
+            provide: NG_VALIDATORS,
+            useExisting: IdentityRevealedValidatorDirective,
+            multi: true,
+        },
+    ],
+    standalone: false
 })
 export class IdentityRevealedValidatorDirective implements Validator {
   validate(control: AbstractControl): ValidationErrors | null {

@@ -2,9 +2,10 @@ import { Component, Input, OnInit, SimpleChanges } from '@angular/core';
 import { Publisher } from '../../models/publisher.model';
 
 @Component({
-  selector: 'app-publisher-details',
-  templateUrl: './publisher-details.component.html',
-  styleUrls: ['./publisher-details.component.css'],
+    selector: 'app-publisher-details',
+    templateUrl: './publisher-details.component.html',
+    styleUrls: ['./publisher-details.component.css'],
+    standalone: false
 })
 export class PublisherDetailsComponent implements OnInit {
   // Receive from parent [selectedPublisherTitle]="parentData"

@@ -10,9 +10,10 @@ import { Publisher } from '../../models/publisher.model';
 import { CreatePublisherDTO } from '../../dtos/create-publisher.dto';
 
 @Component({
-  selector: 'app-publisher-form',
-  templateUrl: './publisher-form.component.html',
-  providers: [PublishersService, FormBuilder],
+    selector: 'app-publisher-form',
+    templateUrl: './publisher-form.component.html',
+    providers: [PublishersService, FormBuilder],
+    standalone: false
 })
 export class PublisherFormComponent implements OnInit {
   publisherForm: FormGroup;

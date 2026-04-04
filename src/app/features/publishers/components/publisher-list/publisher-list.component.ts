@@ -4,10 +4,11 @@ import { Publisher } from '../../models/publisher.model';
 import { PublishersResponse } from '../../models/publisher-responses.model';
 
 @Component({
-  selector: 'app-publisher-list',
-  templateUrl: './publisher-list.component.html',
-  styleUrls: ['./publisher-list.component.css'],
-  providers: [PublishersService],
+    selector: 'app-publisher-list',
+    templateUrl: './publisher-list.component.html',
+    styleUrls: ['./publisher-list.component.css'],
+    providers: [PublishersService],
+    standalone: false
 })
 export class PublisherListComponent implements OnInit {
   // Event to be emited to the parent

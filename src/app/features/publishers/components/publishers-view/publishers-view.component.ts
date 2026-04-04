@@ -4,9 +4,10 @@ import { PublishersService } from '../../services/publishers.service';
 import { PublishersResponse } from '../../models/publisher-responses.model';
 
 @Component({
-  selector: 'app-publishers-view',
-  templateUrl: './publishers-view.component.html',
-  styleUrls: ['./publishers-view.component.css'],
+    selector: 'app-publishers-view',
+    templateUrl: './publishers-view.component.html',
+    styleUrls: ['./publishers-view.component.css'],
+    standalone: false
 })
 export class PublishersViewComponent {
   @Output() selectPublisherEvent: EventEmitter<{ publisherId: string }>;

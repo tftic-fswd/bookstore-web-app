@@ -4,9 +4,10 @@ import { Genre } from '../../../genres/models/genre.model';
 import { GenresService } from '../../../genres/services/genres.service';
 
 @Component({
-  selector: 'app-genres-view',
-  templateUrl: './genres-view.component.html',
-  styleUrls: ['./genres-view.component.css'],
+    selector: 'app-genres-view',
+    templateUrl: './genres-view.component.html',
+    styleUrls: ['./genres-view.component.css'],
+    standalone: false
 })
 export class GenresViewComponent {
   genres: Genre[] | undefined = undefined;

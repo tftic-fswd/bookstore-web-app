@@ -10,9 +10,10 @@ import { Genre } from '../../models/genre.model';
 import { CreateGenreDTO } from '../../dtos/create-genre.dto';
 
 @Component({
-  selector: 'app-genre-form',
-  templateUrl: './genre-form.component.html',
-  providers: [GenresService, FormBuilder],
+    selector: 'app-genre-form',
+    templateUrl: './genre-form.component.html',
+    providers: [GenresService, FormBuilder],
+    standalone: false
 })
 export class GenreFormComponent implements OnInit {
   genreForm: FormGroup;

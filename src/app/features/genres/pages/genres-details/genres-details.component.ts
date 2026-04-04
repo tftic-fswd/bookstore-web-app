@@ -5,9 +5,10 @@ import { GenresService } from '../../services/genres.service';
 import { GenreResponse } from '../../models/genre-responses.model';
 
 @Component({
-  selector: 'app-genres-details',
-  templateUrl: './genres-details.component.html',
-  styleUrls: ['./genres-details.component.css'],
+    selector: 'app-genres-details',
+    templateUrl: './genres-details.component.html',
+    styleUrls: ['./genres-details.component.css'],
+    standalone: false
 })
 export class GenresDetailsComponent {
   genre: Genre | undefined = undefined;

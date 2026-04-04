@@ -5,9 +5,10 @@ import { PublishersService } from '../../services/publishers.service';
 import { PublisherResponse } from '../../models/publisher-responses.model';
 
 @Component({
-  selector: 'app-publishers-details',
-  templateUrl: './publishers-details.component.html',
-  styleUrls: ['./publishers-details.component.css'],
+    selector: 'app-publishers-details',
+    templateUrl: './publishers-details.component.html',
+    styleUrls: ['./publishers-details.component.css'],
+    standalone: false
 })
 export class PublishersDetailsComponent {
   publisher: Publisher | undefined = undefined;

@@ -14,9 +14,10 @@ import { Subscription } from 'rxjs';
  * Reactive form with FormBuilder service.
  */
 @Component({
-  selector: 'app-login-form',
-  templateUrl: './login-form.component.html',
-  styleUrls: ['./login-form.component.css'],
+    selector: 'app-login-form',
+    templateUrl: './login-form.component.html',
+    styleUrls: ['./login-form.component.css'],
+    standalone: false
 })
 export class LoginFormComponent implements OnInit, OnDestroy {
   loginSubscription: Subscription = new Subscription();
