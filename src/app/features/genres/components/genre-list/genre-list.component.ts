@@ -4,10 +4,11 @@ import { Genre } from '../../models/genre.model';
 import { GenresResponse } from '../../models/genre-responses.model';
 
 @Component({
-  selector: 'app-genre-list',
-  templateUrl: './genre-list.component.html',
-  styleUrls: ['./genre-list.component.css'],
-  providers: [GenresService],
+    selector: 'app-genre-list',
+    templateUrl: './genre-list.component.html',
+    styleUrls: ['./genre-list.component.css'],
+    providers: [GenresService],
+    standalone: false
 })
 export class GenreListComponent implements OnInit {
   // Event to be emited to the parent

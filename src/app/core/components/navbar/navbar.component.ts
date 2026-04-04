@@ -3,9 +3,10 @@ import { AuthService } from '../../../features/auth/services/auth.service';
 import { User } from '../../../features/users/model/user.model';
 
 @Component({
-  selector: 'app-navbar',
-  templateUrl: './navbar.component.html',
-  styleUrls: ['./navbar.component.css'],
+    selector: 'app-navbar',
+    templateUrl: './navbar.component.html',
+    styleUrls: ['./navbar.component.css'],
+    standalone: false
 })
 export class NavbarComponent implements OnInit {
   isConnected: boolean = false;

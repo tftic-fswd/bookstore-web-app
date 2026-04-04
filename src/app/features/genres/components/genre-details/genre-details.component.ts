@@ -2,9 +2,10 @@ import { Component, Input, OnInit, SimpleChanges } from '@angular/core';
 import { Genre } from '../../models/genre.model';
 
 @Component({
-  selector: 'app-genre-details',
-  templateUrl: './genre-details.component.html',
-  styleUrls: ['./genre-details.component.css'],
+    selector: 'app-genre-details',
+    templateUrl: './genre-details.component.html',
+    styleUrls: ['./genre-details.component.css'],
+    standalone: false
 })
 export class GenreDetailsComponent implements OnInit {
   // Receive from parent [selectedGenreTitle]="parentData"

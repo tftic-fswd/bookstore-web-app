@@ -4,9 +4,10 @@ import { GenresService } from '../../services/genres.service';
 import { GenresResponse } from '../../models/genre-responses.model';
 
 @Component({
-  selector: 'app-genres-view',
-  templateUrl: './genres-view.component.html',
-  styleUrls: ['./genres-view.component.css'],
+    selector: 'app-genres-view',
+    templateUrl: './genres-view.component.html',
+    styleUrls: ['./genres-view.component.css'],
+    standalone: false
 })
 export class GenresViewComponent {
   @Output() selectGenreEvent: EventEmitter<{ genreId: string }>;

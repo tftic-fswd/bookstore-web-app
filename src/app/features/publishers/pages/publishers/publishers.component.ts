@@ -2,9 +2,10 @@ import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 
 @Component({
-  selector: 'app-publishers',
-  templateUrl: './publishers.component.html',
-  styleUrls: ['./publishers.component.css'],
+    selector: 'app-publishers',
+    templateUrl: './publishers.component.html',
+    styleUrls: ['./publishers.component.css'],
+    standalone: false
 })
 export class PublishersComponent {
   constructor(private router: Router) {}

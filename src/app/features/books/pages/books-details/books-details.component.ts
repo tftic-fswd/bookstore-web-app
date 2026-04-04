@@ -5,9 +5,10 @@ import { BooksService } from '../../services/books.service';
 import { BookResponse } from '../../models/book-responses.model';
 
 @Component({
-  selector: 'app-books-details',
-  templateUrl: './books-details.component.html',
-  styleUrls: ['./books-details.component.css'],
+    selector: 'app-books-details',
+    templateUrl: './books-details.component.html',
+    styleUrls: ['./books-details.component.css'],
+    standalone: false
 })
 export class BooksDetailsComponent {
   book: Book | undefined = undefined;

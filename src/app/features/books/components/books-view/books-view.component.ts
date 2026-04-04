@@ -4,9 +4,10 @@ import { BooksService } from '../../services/books.service';
 import { BooksResponse } from '../../models/book-responses.model';
 
 @Component({
-  selector: 'app-books-view',
-  templateUrl: './books-view.component.html',
-  styleUrls: ['./books-view.component.css'],
+    selector: 'app-books-view',
+    templateUrl: './books-view.component.html',
+    styleUrls: ['./books-view.component.css'],
+    standalone: false
 })
 export class BooksViewComponent {
   @Output() selectBookEvent: EventEmitter<{ bookId: string }>;

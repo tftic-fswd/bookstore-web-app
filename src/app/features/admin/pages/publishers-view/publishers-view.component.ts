@@ -4,9 +4,10 @@ import { Publisher } from '../../../publishers/models/publisher.model';
 import { PublishersService } from '../../../publishers/services/publishers.service';
 
 @Component({
-  selector: 'app-publishers-view',
-  templateUrl: './publishers-view.component.html',
-  styleUrls: ['./publishers-view.component.css'],
+    selector: 'app-publishers-view',
+    templateUrl: './publishers-view.component.html',
+    styleUrls: ['./publishers-view.component.css'],
+    standalone: false
 })
 export class PublishersViewComponent {
   publishers: Publisher[] | undefined = undefined;

@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
 
 @Component({
-  selector: 'app-filter-dropdown',
-  templateUrl: './filter-dropdown.component.html',
-  styleUrls: ['./filter-dropdown.component.css'],
+    selector: 'app-filter-dropdown',
+    templateUrl: './filter-dropdown.component.html',
+    styleUrls: ['./filter-dropdown.component.css'],
+    standalone: false
 })
 export class FilterDropdownComponent {}

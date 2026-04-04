@@ -5,9 +5,10 @@ import { AuthorsService } from '../../services/authors.service';
 import { AuthorResponse } from '../../models/author-responses.model';
 
 @Component({
-  selector: 'app-authors-details',
-  templateUrl: './authors-details.component.html',
-  styleUrls: ['./authors-details.component.css'],
+    selector: 'app-authors-details',
+    templateUrl: './authors-details.component.html',
+    styleUrls: ['./authors-details.component.css'],
+    standalone: false
 })
 export class AuthorsDetailsComponent {
   author: Author | undefined = undefined;

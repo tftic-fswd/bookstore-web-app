@@ -4,9 +4,10 @@ import { UsersService } from '../../../users/services/users.service';
 import { UsersResponse } from '../../../users/model/user-responses.model';
 
 @Component({
-  selector: 'app-users-view',
-  templateUrl: './users-view.component.html',
-  styleUrls: ['./users-view.component.css'],
+    selector: 'app-users-view',
+    templateUrl: './users-view.component.html',
+    styleUrls: ['./users-view.component.css'],
+    standalone: false
 })
 export class UsersViewComponent {
   users: User[] | undefined = undefined;

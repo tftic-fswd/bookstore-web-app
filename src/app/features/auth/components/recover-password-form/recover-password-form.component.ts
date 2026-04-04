@@ -3,9 +3,10 @@ import { AuthService } from '../../services/auth.service';
 import { FormBuilder, FormControl, Validators } from '@angular/forms';
 
 @Component({
-  selector: 'app-recover-password-form',
-  templateUrl: './recover-password-form.component.html',
-  styleUrls: ['./recover-password-form.component.css'],
+    selector: 'app-recover-password-form',
+    templateUrl: './recover-password-form.component.html',
+    styleUrls: ['./recover-password-form.component.css'],
+    standalone: false
 })
 export class RecoverPasswordFormComponent {
   recoverForm = this.formBuilder.group({

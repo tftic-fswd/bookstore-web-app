@@ -3,10 +3,11 @@ import { AuthorsService } from '../../services/authors.service';
 import { Author } from '../../models/author.model';
 
 @Component({
-  selector: 'app-author-list',
-  templateUrl: './author-list.component.html',
-  styleUrls: ['./author-list.component.css'],
-  providers: [AuthorsService],
+    selector: 'app-author-list',
+    templateUrl: './author-list.component.html',
+    styleUrls: ['./author-list.component.css'],
+    providers: [AuthorsService],
+    standalone: false
 })
 export class AuthorListComponent implements OnInit {
   // Event to be emited to the parent

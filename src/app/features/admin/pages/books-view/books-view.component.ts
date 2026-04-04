@@ -4,9 +4,10 @@ import { Book } from '../../../books/models/book.model';
 import { BooksService } from '../../../books/services/books.service';
 
 @Component({
-  selector: 'app-books-view',
-  templateUrl: './books-view.component.html',
-  styleUrls: ['./books-view.component.css'],
+    selector: 'app-books-view',
+    templateUrl: './books-view.component.html',
+    styleUrls: ['./books-view.component.css'],
+    standalone: false
 })
 export class BooksViewComponent {
   books: Book[] | undefined = undefined;

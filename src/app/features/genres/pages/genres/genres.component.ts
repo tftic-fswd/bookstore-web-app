@@ -2,9 +2,10 @@ import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 
 @Component({
-  selector: 'app-genres',
-  templateUrl: './genres.component.html',
-  styleUrls: ['./genres.component.css'],
+    selector: 'app-genres',
+    templateUrl: './genres.component.html',
+    styleUrls: ['./genres.component.css'],
+    standalone: false
 })
 export class GenresComponent {
   constructor(private router: Router) {}

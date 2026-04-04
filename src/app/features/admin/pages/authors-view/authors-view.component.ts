@@ -4,9 +4,10 @@ import { AuthorsResponse } from '../../../authors/models/author-responses.model'
 import { Author } from '../../../authors/models/author.model';
 
 @Component({
-  selector: 'app-authors-view',
-  templateUrl: './authors-view.component.html',
-  styleUrls: ['./authors-view.component.css'],
+    selector: 'app-authors-view',
+    templateUrl: './authors-view.component.html',
+    styleUrls: ['./authors-view.component.css'],
+    standalone: false
 })
 export class AuthorsViewComponent implements OnInit {
   authors: Author[] | undefined = undefined;

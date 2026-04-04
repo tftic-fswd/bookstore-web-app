@@ -4,10 +4,11 @@ import { Book } from '../../models/book.model';
 import { BooksResponse } from '../../models/book-responses.model';
 
 @Component({
-  selector: 'app-book-list',
-  templateUrl: './book-list.component.html',
-  styleUrls: ['./book-list.component.css'],
-  providers: [BooksService],
+    selector: 'app-book-list',
+    templateUrl: './book-list.component.html',
+    styleUrls: ['./book-list.component.css'],
+    providers: [BooksService],
+    standalone: false
 })
 export class BookListComponent implements OnInit {
   // Event to be emited to the parent

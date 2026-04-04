@@ -7,9 +7,10 @@ import { passwordMatchValidator } from '../../directives/matching-password.direc
  * Reactive form with FormBuilder service.
  */
 @Component({
-  selector: 'app-register-form',
-  templateUrl: './register-form.component.html',
-  styleUrls: ['./register-form.component.css'],
+    selector: 'app-register-form',
+    templateUrl: './register-form.component.html',
+    styleUrls: ['./register-form.component.css'],
+    standalone: false
 })
 export class RegisterFormComponent {
   registerForm = this.formBuilder.group(

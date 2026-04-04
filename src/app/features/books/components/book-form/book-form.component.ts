@@ -10,9 +10,10 @@ import { Book } from '../../models/book.model';
 import { CreateBookDTO } from '../../dtos/create-book.dto';
 
 @Component({
-  selector: 'app-book-form',
-  templateUrl: './book-form.component.html',
-  providers: [BooksService, FormBuilder],
+    selector: 'app-book-form',
+    templateUrl: './book-form.component.html',
+    providers: [BooksService, FormBuilder],
+    standalone: false
 })
 export class BookFormComponent implements OnInit {
   bookForm: FormGroup;

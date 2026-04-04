@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 
 @Component({
-  selector: 'app-publishers-add',
-  templateUrl: './publishers-add.component.html',
-  styleUrls: ['./publishers-add.component.css']
+    selector: 'app-publishers-add',
+    templateUrl: './publishers-add.component.html',
+    styleUrls: ['./publishers-add.component.css'],
+    standalone: false
 })
 export class PublishersAddComponent {
 
